@@ -36,6 +36,7 @@ _Flywheel:_ A versatile flywheel class with both open & closed-loop control
     -FlywheelIOTalonFX.java - Hardware class for interfacing with TalonFX motor controllers. Contains the majority of logic and actual code of the subsystem.
 
 _Intake:_ A simple foldout intake class
+
     -Intake.java - Top level, highly abstracted class, designed for users to interact with
 
     -IntakeIO.java - Subsystem architecture in the form of an interface, designed only to act as a medium between the hardware classes and _Intake.java_
