@@ -25,4 +25,12 @@ _admin_ - Another standard RBSI branch, which we also don't push to.
 
 _Flywheel:_ A versatile flywheel class with both open & closed-loop control
        
-    -Flywheel.java -
+    -Flywheel.java - Top level, highly abstracted class, designed for users to interact with.
+    
+    -FlywheelIO.java - Subsystem architecture in the form of an interface, designed only to act as a medium between the hardware classes and _Flywheel.java_
+
+        -FlywheelIOInputs - Simple class nested within _FlywheelIO.java_ which contains the "inputs" for the subsystem
+
+    -FlywheelIOSpark.java - Hardware class for interfacing with Spark motor controllers, SparkMAXes specifically. Contains the majority of logic and actual code of the subsystem.
+
+    -FlywheelIOTalonFX.java - Hardware class for interfacing with TalonFX motor controllers. Contains the majority of logic and actual code of the subsystem.
