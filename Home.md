@@ -6,6 +6,7 @@ Welcome to the COLTech9059-Competition-REBUILT2026 wiki! This page will be a hom
 [2026 Robot CAD](https://cad.onshape.com/documents/c767003784e7e03cb759c754/w/743ba475ed7f20bd20f1f305/e/5576ba2085dd2ff16cde2e38?renderMode=0&uiState=6983d2a94424749a90128384)
 
 **Active Branches:**
+
 _main:_ The primary functional branch, containing all of our comp-ready, (hopefully) fully functional code. It is protected by a ruleset, and pushes will only be approved once the code has been thoroughly tested.
 
 _dev:_ The primary development branch, containing most of our in-progress code for subsystems, controls, etc. Most new code will be written on this branch, and merged into main later.
