@@ -6,5 +6,11 @@ Welcome to the COLTech9059-Competition-REBUILT2026 wiki! This page will be a hom
 
 **Active Branches:**
 _main:_ The primary functional branch, containing all of our comp-ready, (hopefully) fully functional code. It is protected by a ruleset, and pushes will only be approved once the code has been thoroughly tested.
+
 _dev:_ The primary development branch, containing most of our in-progress code for subsystems, controls, etc. Most new code will be written on this branch, and merged into main later.
-_dev_vision:_ The secondary development branch, used exclusively for vision and the associated code. All vision related tests, methods, commands, etc. will be developed and tested on this branch before being merged into dev or main. Primarily maintained and pushed to by @
+
+_dev_vision:_ The secondary development branch, used exclusively for vision and the associated code. All vision related tests, methods, commands, etc. will be developed and tested on this branch before being merged into dev or main. Primarily maintained and pushed to by [@Lunaradical](https://github.com/Lunaradical)
+
+_template_sync:_ A standard RBSI branch for syncing with the template. We do not push to this branch.
+
+_admin:_ Another standard RBSI branch, which we also don't push to.
