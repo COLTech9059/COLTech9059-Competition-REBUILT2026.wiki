@@ -18,3 +18,10 @@ _dev_vision:_ The secondary development branch, used exclusively for vision and 
 _template_sync:_ A standard RBSI branch for syncing with the template. We do not push to this branch.
 
 _admin:_ Another standard RBSI branch, which we also don't push to.
+
+
+
+**Subsystem Documentation:**
+
+_Flywheel:_ A versatile flywheel class with both open & closed-loop control
+          - Flywheel.java:
