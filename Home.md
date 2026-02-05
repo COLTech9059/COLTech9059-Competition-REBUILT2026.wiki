@@ -35,6 +35,8 @@ _Flywheel:_ A versatile flywheel class with both open & closed-loop control
 
     -FlywheelIOTalonFX.java - Hardware class for interfacing with TalonFX motor controllers. Contains the majority of logic and actual code of the subsystem.
 
+    -FlywheelIOHybrid.java - Hardware class, like those above, but the flywheel is controlled by TalonFXs, and the feed motor is a SparkMAX
+
 _Intake:_ A simple foldout intake class
 
     -Intake.java - Top level, highly abstracted class, designed for users to interact with
@@ -46,3 +48,17 @@ _Intake:_ A simple foldout intake class
     -IntakeIOSpark.java - Hardware class for interfacing with Spark motor controllers, SparkMAXes specifically. Contains the majority of logic and actual code of the subsystem.
 
     -IntakeIOTalonFX.java - Hardware class for interfacing with TalonFX motor controllers. Contains the majority of logic and actual code of the subsystem.
+
+    -IntakeIOHybrid.java - Hardware class, like those above, but the intake is controlled by a TalonFX, while the position motor is a SparkMAX
+
+_Climber:_ A simple motor-driven climber class
+
+    -Climber.java - Top level, highly abstracted class, designed for users to interact with
+
+    -ClimberIO.java - Subsystem architecture in the form of an interface, designed only to act as a medium between the hardware classes and _Climber.java_
+
+        -ClimberIOInputs - Simple class nested within _ClimberIO.java_ which contains the "inputs" for the subsystem
+
+    -ClimberIOSpark.java - Hardware class for interfacing with Spark motor controllers, SparkMAXes specifically. Contains the majority of logic and actual code of the subsystem.
+
+    -ClimberIOTalonFX.java - Hardware class for interfacing with TalonFX motor controllers. Contains the majority of logic and actual code of the subsystem.
